@@ -12,6 +12,8 @@
 7. Релиз
 8. Поддержка
 
+![Проблема](http://metapowercoursearhive.com/pictures/ol/reshenie-problem-land/chel-vop.jpg)
+
 dog | bird | cat
 ----|------|----
 foo | foo  | foo
