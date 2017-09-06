@@ -12,4 +12,10 @@
 7. Релиз
 8. Поддержка
 
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
+
 [Ошибка 1](https://github.com/sankaaa62/-/issues/1)
